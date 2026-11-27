@@ -16,6 +16,8 @@ Team waterMaster. The responsibilities below match Table 22 in the 27 November 2
 | JIANG Jianing | 60694410 | KNN, interactions, model comparison, learning curves | Core comparison, controlled experiments, learning curves (X2) |
 | CHEN Pengjian | 60214097 | Cleaning, encoding, linear and regularised models | `src`, linear baselines, split and encoding checks |
 
+The code repository belongs to all four members: https://github.com/pipiwolve/Team-waterMaster
+
 ## Layout
 
 | Path | Purpose |
