@@ -11,10 +11,10 @@ Team waterMaster. The responsibilities below match Table 22 in the 27 November 2
 
 | Member | UID | Responsibility | Related modules |
 |---|---|---|---|
-| 郑奕 Yi Zheng | 60901579 | Ablation, error groups | Feature removal, group tables, coverage |
-| 韦冰清 Wei Bingqing | 60961670 | Problem framing, EDA, target transformation | Data audit, exploratory figures, raw/log comparison |
-| 蒋佳宁 JIANG Jianing | 60694410 | KNN, interactions, model comparison, learning curves | Core comparison, controlled experiments, learning curves (X2) |
-| 陈鹏健 CHEN Pengjian | 60214097 | Cleaning, encoding, linear and regularised models | `src`, linear baselines, split and encoding checks |
+| Yi Zheng | 60901579 | Ablation, error groups | Feature removal, group tables, coverage |
+| Wei Bingqing | 60961670 | Problem framing, EDA, target transformation | Data audit, exploratory figures, raw/log comparison |
+| JIANG Jianing | 60694410 | KNN, interactions, model comparison, learning curves | Core comparison, controlled experiments, learning curves (X2) |
+| CHEN Pengjian | 60214097 | Cleaning, encoding, linear and regularised models | `src`, linear baselines, split and encoding checks |
 
 ## Layout
 
