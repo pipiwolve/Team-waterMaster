@@ -51,7 +51,7 @@ if a.mode in ['all','report']:
     step('final_figures.py')  # 11 figures + black-text set for the appendix
     if (PROJECT/'scripts'/'build_final_documents.py').exists():step('build_final_documents.py')
     if a.office and (PROJECT/'scripts'/'export_pdf.py').exists():step('export_pdf.py','--office',str(a.office.resolve()))
-    print('Slides and appendix: node scripts/build_final_deck.js ; node scripts/build_appendix.js',flush=True)
+    print('Appendix: node scripts/build_appendix.js',flush=True)
 record['finished']=datetime.now().isoformat()
 (root/'logs'/f'run_{a.mode}.json').write_text(json.dumps(record,indent=2),encoding='utf-8')
 print(f'Completed {a.mode}: {root}')

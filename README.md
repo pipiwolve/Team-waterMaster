@@ -2,7 +2,7 @@
 
 DSC5001 Statistical Machine Learning I · Predicting Used-Car Prices · 27 November 2026
 
-This folder holds all source code behind the results, figures, slides and appendix. The technical appendix
+This folder holds all source code behind the results, figures and appendix. The technical appendix
 documents the protocol, model settings, formulas and every reported number.
 
 ## Members
@@ -31,7 +31,6 @@ Team waterMaster. The responsibilities below match Table 22 in the 27 November 2
 | `scripts/research_depth.py` | D1 2 × 2 feature removal and D2 group-wise CQR; protocol in `docs/depth_protocol.md` |
 | `scripts/verify_*.py`, `check_encoding.py` | Independent recomputation of metrics, splits, predictions and file encodings |
 | `scripts/final_figures.py` | The 11 figures (one chart type each) → `figures/final`, plus a black-text set for the appendix |
-| `scripts/build_final_deck.js` | 10-slide PowerPoint; speaker notes in `presentation/notes_source.json` |
 | `scripts/build_appendix.js` | This appendix as a Word file (Times New Roman, native equations) |
 | `predict.py`, `scripts/predict_unlabelled.py` | Price and 90% interval for new listings with the saved model |
 | `scripts/package_delivery.py`, `save_baselines.py` | Packaging with SHA-256 manifest; saving original baselines |
@@ -51,8 +50,8 @@ pip install -r requirements.txt
 python run_project.py all --output runs/reproduction --threads 4   # data -> models -> results -> figures
 python run_project.py verify --output runs/reproduction             # independent checks only
 python predict.py --input data/raw/used_car_testA_20200313.csv --output runs/testA.csv --artifact-root runs/reproduction
-npm install docx pptxgenjs
-node scripts/build_final_deck.js && node scripts/build_appendix.js # slides and appendix (run from this folder)
+npm install docx
+node scripts/build_appendix.js # appendix (run from this folder)
 ```
 
 Seed 20261026 fixes the 90,000 / 30,000 / 30,000 split. With four threads the core stage takes about 8 minutes and the

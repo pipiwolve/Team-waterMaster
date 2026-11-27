@@ -382,7 +382,7 @@ table(['File', 'Purpose'], [
   ['scripts/research_depth.py', 'D1 feature removal and D2 group-wise calibration'],
   ['scripts/verify_*.py', 'Independent recomputation of metrics, splits and predictions'],
   ['scripts/final_figures.py', 'The eleven figures (one chart type each)'],
-  ['scripts/build_final_deck.js, build_appendix.js', 'Slides and this appendix'],
+  ['scripts/build_appendix.js', 'This appendix'],
 ], [4026, 5000], ['l', 'l']);
 P('Full reproduction: *python run_project.py all --output runs/reproduction --threads 4*. Checks only: *python run_project.py verify --output runs/reproduction*. With four threads the core stage takes about 8 minutes and the robustness stage about 4 minutes. Outputs are written to a new folder; existing results are never overwritten.');
 
