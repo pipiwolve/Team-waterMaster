@@ -1,10 +1,20 @@
 # Team waterMaster — Code Appendix
 
 DSC5001 Statistical Machine Learning I · Predicting Used-Car Prices · 27 November 2026
-Yi Zheng (60901579) · Wei Bingqing (60961670) · JIANG Jianing (60694410) · CHEN Pengjian (60214097)
 
 This folder holds all source code behind the results, figures, slides and appendix. The technical appendix
-(`../Team-waterMaster-Appendix.pdf`) documents the protocol, model settings, formulas and every reported number.
+documents the protocol, model settings, formulas and every reported number.
+
+## Members
+
+Team waterMaster. The responsibilities below match Table 22 in the 27 November 2026 appendix.
+
+| Member | UID | Responsibility | Related modules |
+|---|---|---|---|
+| 郑奕 Yi Zheng | 60901579 | Ablation, error groups | Feature removal, group tables, coverage |
+| 韦冰清 Wei Bingqing | 60961670 | Problem framing, EDA, target transformation | Data audit, exploratory figures, raw/log comparison |
+| 蒋佳宁 JIANG Jianing | 60694410 | KNN, interactions, model comparison, learning curves | Core comparison, controlled experiments, learning curves (X2) |
+| 陈鹏健 CHEN Pengjian | 60214097 | Cleaning, encoding, linear and regularised models | `src`, linear baselines, split and encoding checks |
 
 ## Layout
 
