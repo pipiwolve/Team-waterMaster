@@ -116,7 +116,8 @@ function eq(xml, where) {
 body.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('**Team-waterMaster-Appendix**') }));
 body.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('**Predicting Used-Car Prices: Prediction Accuracy, Feature Value and Uncertainty**') }));
 body.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: runs('DSC5001 Statistical Machine Learning I · Team waterMaster · 27 November 2026') }));
-body.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 240 }, children: runs('Yi Zheng (60901579); Wei Bingqing (60961670); JIANG Jianing (60694410); CHEN Pengjian (60214097)') }));
+body.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 40 }, children: runs('Yi Zheng (60901579); Wei Bingqing (60961670); JIANG Jianing (60694410); CHEN Pengjian (60214097)') }));
+body.push(new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 160 }, children: runs('https://github.com/pipiwolve/Team-waterMaster') }));
 
 // =====================================================================
 H1('A1. Purpose and Scope');
@@ -407,7 +408,6 @@ H1('References');
   'Gneiting, T., & Raftery, A. E. (2007). Strictly proper scoring rules, prediction, and estimation. *Journal of the American Statistical Association*, 102(477), 359–378.',
   'Apley, D. W., & Zhu, J. (2020). Visualizing the effects of predictor variables in black box supervised learning models. *Journal of the Royal Statistical Society: Series B*, 82(4), 1059–1086.',
   'Tianchi. Used Car Price Prediction, dataset ID 220539. https://tianchi.aliyun.com/dataset/220539',
-  'Yi Zheng (60901579), Wei Bingqing (60961670), JIANG Jianing (60694410), and CHEN Pengjian (60214097). Source code for this appendix. https://github.com/pipiwolve/Team-waterMaster',
 ].forEach((t) => body.push(new Paragraph({ alignment: AlignmentType.LEFT, indent: { left: 480, hanging: 480 }, spacing: { after: 80, line: 300 }, children: runs(t) })));
 
 // ---------------------------------------------------------------- document
