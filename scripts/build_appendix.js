@@ -367,7 +367,7 @@ P('The benchmark was used in earlier project rounds, so it is not a blind test. 
 
 // =====================================================================
 H1('A15. Code and Reproduction');
-P('All code is in the folder “code” delivered with this appendix (Python 3.12; package versions in requirements.txt: numpy 2.5.4, pandas 3.1.1, scipy 1.18.1, scikit-learn 1.9.1, lightgbm 4.7.0, matplotlib 3.11.2, statsmodels 0.15.0). The raw data are not bundled; place the three CSV files in code/data/raw.');
+P('All code is in the folder “code” delivered with this appendix (Python 3.12; package versions in requirements.txt: numpy 2.5.4, pandas 3.1.1, scipy 1.18.1, scikit-learn 1.9.1, lightgbm 4.7.0, matplotlib 3.11.2, statsmodels 0.15.0). The raw data are not bundled; place the three CSV files in code/data/raw. A permanent copy of this code is at https://github.com/pipiwolve/Team-waterMaster.');
 tableCaption('Code inventory');
 table(['File', 'Purpose'], [
   ['run_project.py', 'Entry point: all, core, research, verify, report'],
